@@ -43,6 +43,7 @@ window.I18N_EN = {
     'p1.b1': 'Corpus built from Niger’s National Institute of Statistics (INS) data',
     'p1.b2': 'Fine-tuning of an open-source language model',
     'p1.b3': 'Accurate, contextual answers',
+    'p1.demo': 'Watch the thesis defence demo',
 
     'p2.meta': '02 · AI · Conversational assistant',
     'p2.tag': 'The AI assistant of the EduNiger digital library.',
@@ -50,13 +51,13 @@ window.I18N_EN = {
     'p2.b2': 'Built on the Gemma model',
     'p2.b3': 'Integrated into the web and mobile apps',
 
-    'p3.meta': '03 · Mobile · University',
+    'p3.meta': '04 · Mobile · University',
     'p3.tag': 'Thesis management for UAM students, in one app.',
     'p3.b1': 'Authentication and student profile activation',
     'p3.b2': 'Thesis submission, news feed, notifications',
     'p3.b3': 'Student, supervisor and administrator roles',
 
-    'p4.meta': '04 · Education · Web &amp; mobile',
+    'p4.meta': '03 · Education · Web &amp; mobile',
     'p4.tag': 'A free and accessible digital library for education.',
     'p4.b1': 'Web app and mobile apps',
     'p4.b2': 'Interfaces for members and administrators',

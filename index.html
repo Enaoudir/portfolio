@@ -23,7 +23,7 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=8">
+    <link rel="stylesheet" href="style.css?v=9">
 </head>
 
 <body>
@@ -136,6 +136,8 @@
                         <li data-i18n="p1.b3">Réponses précises et contextualisées</li>
                     </ul>
                     <div class="tags"><span>Python</span><span>Transformers</span><span>Hugging Face</span></div>
+                    <button class="link-btn" onclick="openYoutubeModal('8OiJJ3dJWUU')"><i
+                            class="fa-solid fa-circle-play"></i> <span data-i18n="p1.demo">Voir la démo de soutenance</span></button>
                 </article>
 
                 <article class="project" data-category="ia">
@@ -153,21 +155,8 @@
                             class="fa-solid fa-circle-play"></i> <span data-i18n="p.demo">Voir la démo</span></button>
                 </article>
 
-                <article class="project" data-category="mobile">
-                    <span class="project-meta" data-i18n="p3.meta">03 · Mobile · Université</span>
-                    <h3 class="project-title">CAT-INNOV</h3>
-                    <p class="project-tagline" data-i18n="p3.tag">La gestion des mémoires des étudiants de l'UAM,
-                        dans une application.</p>
-                    <ul class="project-points">
-                        <li data-i18n="p3.b1">Authentification et activation du profil étudiant</li>
-                        <li data-i18n="p3.b2">Soumission de mémoires, actualités, notifications</li>
-                        <li data-i18n="p3.b3">Rôles étudiant, encadreur et administrateur</li>
-                    </ul>
-                    <div class="tags"><span>Flutter</span><span>PHP API</span><span>MySQL</span></div>
-                </article>
-
                 <article class="project" data-category="mobile web">
-                    <span class="project-meta" data-i18n="p4.meta">04 · Éducation · Web &amp; mobile</span>
+                    <span class="project-meta" data-i18n="p4.meta">03 · Éducation · Web &amp; mobile</span>
                     <h3 class="project-title">EduNiger</h3>
                     <p class="project-tagline" data-i18n="p4.tag">Une bibliothèque numérique éducative, gratuite et
                         accessible.</p>
@@ -181,6 +170,19 @@
                             data-i18n="p.visit">Voir le site</span> <i class="fa-solid fa-arrow-right"></i></a>
                 </article>
 
+                <article class="project" data-category="mobile">
+                    <span class="project-meta" data-i18n="p3.meta">04 · Mobile · Université</span>
+                    <h3 class="project-title">CAT-INNOV</h3>
+                    <p class="project-tagline" data-i18n="p3.tag">La gestion des mémoires des étudiants de l'UAM,
+                        dans une application.</p>
+                    <ul class="project-points">
+                        <li data-i18n="p3.b1">Authentification et activation du profil étudiant</li>
+                        <li data-i18n="p3.b2">Soumission de mémoires, actualités, notifications</li>
+                        <li data-i18n="p3.b3">Rôles étudiant, encadreur et administrateur</li>
+                    </ul>
+                    <div class="tags"><span>Flutter</span><span>PHP API</span><span>MySQL</span></div>
+                </article>
+
                 <article class="project" data-category="web">
                     <span class="project-meta" data-i18n="p5.meta">05 · Web · Recherche universitaire</span>
                     <h3 class="project-title">BaseUAM</h3>
@@ -192,8 +194,6 @@
                         <li data-i18n="p5.b3">Recherche, consultation et administration</li>
                     </ul>
                     <div class="tags"><span>PHP</span><span>MySQL</span></div>
-                    <a class="link-btn" href="https://baseuam.org" target="_blank" rel="noopener"><span
-                            data-i18n="p.visit">Voir le site</span> <i class="fa-solid fa-arrow-right"></i></a>
                 </article>
 
                 <article class="project" data-category="web">
@@ -206,8 +206,6 @@
                         <li data-i18n="p6.b3">De l'analyse des besoins à la production</li>
                     </ul>
                     <div class="tags"><span>PHP</span><span>MySQL</span><span>UI/UX</span></div>
-                    <a class="link-btn" href="https://starconnect.store" target="_blank" rel="noopener"><span
-                            data-i18n="p.visit">Voir le site</span> <i class="fa-solid fa-arrow-right"></i></a>
                 </article>
 
                 <article class="project" data-category="mobile">
@@ -560,11 +558,12 @@
         <div class="modal-content">
             <button class="modal-close" onclick="closeVideoModal()" aria-label="Fermer">&times;</button>
             <video id="modal-video" controls></video>
+            <div class="modal-embed" id="modal-embed" hidden></div>
         </div>
     </div>
 
-    <script src="i18n.js?v=7"></script>
-    <script src="script.js?v=7"></script>
+    <script src="i18n.js?v=8"></script>
+    <script src="script.js?v=9"></script>
 
     <!-- Statistiques de visites (GoatCounter, sans cookies) -->
     <script data-goatcounter="https://ridouane.goatcounter.com/count"

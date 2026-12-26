@@ -113,9 +113,24 @@ function openVideoModal(url) {
     video.play();
 }
 
+function openYoutubeModal(id) {
+    const modal = document.getElementById('video-modal');
+    const video = document.getElementById('modal-video');
+    const embed = document.getElementById('modal-embed');
+    video.hidden = true;
+    embed.hidden = false;
+    embed.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id +
+        '?autoplay=1&rel=0" title="YouTube" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+    modal.classList.add('active');
+}
+
 function closeVideoModal() {
     const modal = document.getElementById('video-modal');
     const video = document.getElementById('modal-video');
+    const embed = document.getElementById('modal-embed');
+    embed.innerHTML = '';
+    embed.hidden = true;
+    video.hidden = false;
     video.pause();
     video.removeAttribute('src');
     video.load();
