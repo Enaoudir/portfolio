@@ -1,721 +1,570 @@
 <!DOCTYPE html>
-<html lang="fr" class="dark">
+<html lang="fr" data-theme="light">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aboubacar Hamidou Ridouane | Ingénieur IA & Développeur Mobile</title>
-    <meta name="description" content="Aboubacar Hamidou Ridouane, Ingénieur IA & Développeur Mobile : LLM, RAG, vision par ordinateur et applications mobiles.">
-    <!-- Fonts -->
+    <meta name="description"
+        content="Aboubacar Hamidou Ridouane, Ingénieur IA & Développeur Mobile à Niamey : LLM, NLP, applications Flutter et Android.">
+    <script>
+        /* Applique le thème avant l'affichage, pour éviter un flash */
+        (function () {
+            var t = localStorage.getItem('theme');
+            if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EAR%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
-    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- Custom Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=5">
+    <link rel="stylesheet" href="style.css?v=7">
 </head>
 
 <body>
 
-    <!-- 0. Neural Network Background Canvas -->
-    <canvas id="neural-canvas"></canvas>
-
-    <!-- 1. Navigation Bar -->
-    <nav class="navbar glass-panel">
-        <a href="#" class="logo">
-            <div class="logo-dot"></div>
-            <span>RIDOUANE.AI</span>
-        </a>
-        <ul class="nav-links">
-            <li><a href="#about">Compétences</a></li>
-            <li><a href="#parcours">Parcours</a></li>
-            <li><a href="#projects">Projets</a></li>
-            <li><a href="#media">Médias</a></li>
-            <li><a href="#events">Événements</a></li>
-            <li><a href="#certifications">Certifications</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="nav-actions">
-            <a href="cv/CV-Aboubacar-Hamidou-Ridouane.pdf" download data-goatcounter-click="telechargement-cv" class="btn btn-secondary nav-cv-btn"><i class="fa-solid fa-file-arrow-down"></i> CV</a>
-            <a href="#contact" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem;">Me Contacter</a>
-        </div>
-    </nav>
-
-    <!-- 2. Hero Section -->
-    <section class="hero container">
-        <div class="hero-grid">
-            <div class="hero-content">
-                <div class="status-badge">
-                    <div class="status-dot"></div>
-                    Disponible pour missions IA & Mobile
-                </div>
-                <h1 class="hero-title">Ingénieur <span class="gradient-text">IA</span> & Développeur
-                    <span class="gradient-text">Mobile</span></h1>
-                <p class="hero-subtitle">
-                    Je conçois des solutions d'intelligence artificielle (LLM, RAG, vision par ordinateur) et je les
-                    intègre dans des applications mobiles performantes, pensées pour leurs utilisateurs.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-brain"></i> Explorer les
-                        Projets</a>
-                    <a href="cv/CV-Aboubacar-Hamidou-Ridouane.pdf" download data-goatcounter-click="telechargement-cv" class="btn btn-secondary"><i class="fa-solid fa-file-arrow-down"></i> Télécharger mon
-                        CV</a>
-                </div>
-            </div>
-
-            <!-- Avatar Holographique IA -->
-            <div class="hero-avatar-container">
-                <div class="hero-avatar-card glass-panel">
-                    <div class="hero-avatar-inner">
-                        <div class="avatar-graphic">
-                            <img src="images/photo.png" alt="Aboubacar Hamidou Ridouane" class="avatar-photo">
-                        </div>
-                        <div class="avatar-meta">
-                            <h3 class="avatar-name">ABOUBACAR HAMIDOU Ridouane</h3>
-                            <p class="avatar-role">// AI Engineer & Mobile Developer</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Stats Bar -->
-            <div class="hero-stats glass-panel">
-                <div class="stat-item">
-                    <div class="stat-number gradient-text">5+ ans</div>
-                    <div class="stat-label">D'expérience en développement</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number gradient-text">8</div>
-                    <div class="stat-label">Projets IA, mobile & web livrés</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number gradient-text">AOAI 2026</div>
-                    <div class="stat-label">Équipe nationale du Niger</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 3. Architectures & Competences -->
-    <section id="about" class="section-padding container">
-        <div class="section-header">
-            <span class="section-tag">// Core Competencies</span>
-            <h2 class="section-title">Compétences Techniques</h2>
-        </div>
-
-        <div class="skills-grid">
-            <div class="skill-card glass-panel">
-                <div class="skill-icon"><i class="fa-solid fa-mobile-screen"></i></div>
-                <h3 class="skill-title">Développement Mobile</h3>
-                <p class="skill-desc">Conception et développement d'applications mobiles Android et iOS, avec
-                    intégration de fonctionnalités d'IA embarquées ou connectées à des API.</p>
-                <div class="skill-tags">
-                    <span class="tag">Flutter / Dart</span>
-                    <span class="tag">Android (Java)</span>
-                    <span class="tag">MVVM / Clean Archi</span>
-                    <span class="tag">SQLite</span>
-                </div>
-            </div>
-
-            <div class="skill-card glass-panel">
-                <div class="skill-icon"><i class="fa-solid fa-network-wired"></i></div>
-                <h3 class="skill-title">LLMs & Generative AI</h3>
-                <p class="skill-desc">Conception de pipelines RAG avancés, Fine-tuning sous contraintes (LoRA/QLoRA),
-                    Quantization et optimisation de prompts avec LangChain & LlamaIndex.</p>
-                <div class="skill-tags">
-                    <span class="tag">PyTorch</span>
-                    <span class="tag">HuggingFace</span>
-                    <span class="tag">vLLM</span>
-                    <span class="tag">DeepSpeed</span>
-                </div>
-            </div>
-
-            <div class="skill-card glass-panel">
-                <div class="skill-icon"><i class="fa-solid fa-eye"></i></div>
-                <h3 class="skill-title">Computer Vision & Autonomie</h3>
-                <p class="skill-desc">Détection d'objets temps réel (YOLOv9), segmentation sémantique, suivi vidéo
-                    multi-caméras et déploiement embarqué Edge AI.</p>
-                <div class="skill-tags">
-                    <span class="tag">OpenCV</span>
-                    <span class="tag">TensorRT</span>
-                    <span class="tag">CUDA</span>
-                    <span class="tag">ONNX</span>
-                </div>
-            </div>
-
-            <div class="skill-card glass-panel">
-                <div class="skill-icon"><i class="fa-solid fa-comments"></i></div>
-                <h3 class="skill-title">NLP & Traitement du Langage</h3>
-                <p class="skill-desc">Extraction d'information, classification de texte, NER et systèmes
-                    conversationnels multilingues basés sur des architectures Transformer.</p>
-                <div class="skill-tags">
-                    <span class="tag">spaCy</span>
-                    <span class="tag">Transformers</span>
-                    <span class="tag">BERT</span>
-                    <span class="tag">NLTK</span>
-                </div>
-            </div>
-
-            <div class="skill-card glass-panel">
-                <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
-                <h3 class="skill-title">Backend & API REST</h3>
-                <p class="skill-desc">Conception d'API REST en PHP et de bases de données relationnelles
-                    pour alimenter des applications mobiles et web.</p>
-                <div class="skill-tags">
-                    <span class="tag">PHP</span>
-                    <span class="tag">MySQL</span>
-                    <span class="tag">PostgreSQL</span>
-                    <span class="tag">API REST</span>
-                </div>
-            </div>
-
-            <div class="skill-card glass-panel">
-                <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
-                <h3 class="skill-title">Développement Web</h3>
-                <p class="skill-desc">Plateformes web complètes, de l'analyse des besoins à la mise en
-                    production : BaseUAM, Starconnect, EduNiger.</p>
-                <div class="skill-tags">
-                    <span class="tag">HTML / CSS</span>
-                    <span class="tag">JavaScript</span>
-                    <span class="tag">PHP</span>
-                    <span class="tag">WordPress</span>
-                </div>
-            </div>
-
-            <div class="skill-card glass-panel">
-                <div class="skill-icon"><i class="fa-solid fa-chart-line"></i></div>
-                <h3 class="skill-title">Data Science & ML</h3>
-                <p class="skill-desc">Collecte, nettoyage et structuration de données, entraînement et
-                    évaluation de modèles ; compétitions Kaggle.</p>
-                <div class="skill-tags">
-                    <span class="tag">scikit-learn</span>
-                    <span class="tag">Pandas</span>
-                    <span class="tag">Kaggle</span>
-                    <span class="tag">SQL</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 3bis. Parcours (Expérience & Formation) -->
-    <section id="parcours" class="section-padding container">
-        <div class="section-header">
-            <span class="section-tag">// Career Path</span>
-            <h2 class="section-title">Parcours</h2>
-        </div>
-
-        <div class="parcours-grid">
-            <div class="parcours-col">
-                <h3 class="parcours-heading"><i class="fa-solid fa-briefcase"></i> Expérience</h3>
-                <div class="timeline">
-                    <div class="timeline-item glass-panel">
-                        <div class="timeline-date">2021 — Aujourd'hui</div>
-                        <h4 class="timeline-title">Cofondateur, Développeur IA & Mobile</h4>
-                        <div class="timeline-org">Edu Niger (eduniger.com), Niamey</div>
-                        <p class="timeline-desc">Conception de l'assistant IA Eduna (fine-tuning, prompts, intégration
-                            API), applications mobiles Flutter et Android, API REST PHP et bases MySQL.</p>
-                    </div>
-                    <div class="timeline-item glass-panel">
-                        <div class="timeline-date">2024 — 2025</div>
-                        <h4 class="timeline-title">Mentor en Informatique</h4>
-                        <div class="timeline-org">FAST, Université Abdou Moumouni</div>
-                        <p class="timeline-desc">Accompagnement d'étudiants en Flutter, bases de données, API et
-                            algorithmique ; encadrement de projets et formation à Git.</p>
-                    </div>
-                    <div class="timeline-item glass-panel">
-                        <div class="timeline-date">2023 — Aujourd'hui</div>
-                        <h4 class="timeline-title">Créateur de Contenus Tech</h4>
-                        <div class="timeline-org">Chaîne YouTube Edu Niger</div>
-                        <p class="timeline-desc">Vidéos de vulgarisation et formations en informatique et en
-                            technologie.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="parcours-col">
-                <h3 class="parcours-heading"><i class="fa-solid fa-graduation-cap"></i> Formation</h3>
-                <div class="timeline">
-                    <div class="timeline-item glass-panel">
-                        <div class="timeline-date">2026 · Mention Bien</div>
-                        <h4 class="timeline-title">Master Informatique Fondamentale et Appliquée</h4>
-                        <div class="timeline-org">Université Abdou Moumouni de Niamey</div>
-                        <p class="timeline-desc">Spécialité Intelligence Artificielle. Mémoire : modèle d'IA entraîné
-                            sur les données de l'INS du Niger.</p>
-                    </div>
-                    <div class="timeline-item glass-panel">
-                        <div class="timeline-date">2023 · Mention Assez Bien</div>
-                        <h4 class="timeline-title">Licence Informatique Fondamentale et Appliquée</h4>
-                        <div class="timeline-org">Université Abdou Moumouni de Niamey</div>
-                        <p class="timeline-desc">Lauréat de l'UAM pour le cycle Licence.</p>
-                    </div>
-                    <div class="timeline-item glass-panel">
-                        <div class="timeline-date">2020</div>
-                        <h4 class="timeline-title">Baccalauréat série D</h4>
-                        <div class="timeline-org">CES Hima Yankori, Niamey</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 4. Projects Showcase -->
-    <section id="projects" class="section-padding container">
-        <div class="section-header">
-            <span class="section-tag">// Neural Artifacts</span>
-            <h2 class="section-title">Projets IA, Mobile & Web</h2>
-        </div>
-
-        <div class="filter-buttons">
-            <button class="filter-btn active" onclick="filterProjects('all')">Tous</button>
-            <button class="filter-btn" onclick="filterProjects('nlp')">NLP / RAG</button>
-            <button class="filter-btn" onclick="filterProjects('multimodal')">Multimodal</button>
-            <button class="filter-btn" onclick="filterProjects('mobile')">Mobile & Web</button>
-        </div>
-
-        <div class="projects-grid">
-            <!-- Project 1 -->
-            <div class="project-card glass-panel" data-category="nlp">
-                <div>
-                    <div class="project-header">
-                        <span class="project-badge">Mémoire de Master 2</span>
-                        <div class="project-links">
-                            <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i></a>
-                            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title">IA Souveraine du Niger</h3>
-                    <p class="project-desc">Modèle d'intelligence artificielle souverain conçu dans le cadre de ma
-                        soutenance de Master 2, exploitant les données de l'Institut National de la Statistique (INS)
-                        du Niger. Le système permet à tout utilisateur de poser des questions en langage naturel sur
-                        les données socio-économiques du pays et d'obtenir des réponses précises et contextualisées.</p>
-                </div>
-                <div>
-                    <div class="project-metrics">
-                        <div class="metric">
-                            <span class="metric-val">INS Niger</span>
-                            <span class="metric-key">Source des Données</span>
-                        </div>
-                        <div class="metric">
-                            <span class="metric-val">Q&A Naturel</span>
-                            <span class="metric-key">Interaction Utilisateur</span>
-                        </div>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="tag">NLP</span>
-                        <span class="tag">RAG</span>
-                        <span class="tag">LLM</span>
-                        <span class="tag">Python</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 2 -->
-            <div class="project-card glass-panel" data-category="multimodal">
-                <div>
-                    <div class="project-header">
-                        <span class="project-badge">Projet d'Équipe</span>
-                        <div class="project-links">
-                            <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i></a>
-                            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title">EDUNA — Assistant IA d'EduNiger</h3>
-                    <p class="project-desc">EduNiger est une bibliothèque numérique nationale développée par notre
-                        équipe. J'y ai conçu EDUNA, l'assistant IA capable d'interroger l'intégralité du fonds
-                        documentaire — textes, images, PDF et transcriptions audio — en s'appuyant sur le modèle
-                        Gemma.</p>
-                </div>
-                <div>
-                    <div class="project-metrics">
-                        <div class="metric">
-                            <span class="metric-val">Gemma</span>
-                            <span class="metric-key">Modèle Utilisé</span>
-                        </div>
-                        <div class="metric">
-                            <span class="metric-val">Texte/Image/PDF/Audio</span>
-                            <span class="metric-key">Formats Supportés</span>
-                        </div>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="tag">Gemma</span>
-                        <span class="tag">Multimodal RAG</span>
-                        <span class="tag">OCR</span>
-                        <span class="tag">Transcription Audio</span>
-                    </div>
-                    <button class="btn btn-secondary project-demo-btn" onclick="openVideoModal('videos/gemma.mp4')">
-                        <i class="fa-solid fa-circle-play"></i> Voir la Démo
-                    </button>
-                </div>
-            </div>
-
-            <!-- CAT-INNOV — Application Universitaire -->
-            <div class="project-card glass-panel" data-category="mobile">
-                <div>
-                    <div class="project-header">
-                        <span class="project-badge">Application Mobile</span>
-                    </div>
-                    <h3 class="project-title">CAT-INNOV — Application Universitaire</h3>
-                    <p class="project-desc">Application mobile Flutter qui permet aux étudiants de l'UAM de gérer leur mémoire avec la CATI :
-                        authentification, activation du profil étudiant, soumission de mémoires, actualités,
-                        notifications et gestion des rôles étudiant, encadreur et administrateur.</p>
-                </div>
-                <div>
-                    <div class="project-metrics">
-                        <div class="metric">
-                            <span class="metric-val">Flutter</span>
-                            <span class="metric-key">Framework</span>
-                        </div>
-                        <div class="metric">
-                            <span class="metric-val">MVC + API REST</span>
-                            <span class="metric-key">Architecture</span>
-                        </div>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="tag">Flutter</span>
-                        <span class="tag">Dart</span>
-                        <span class="tag">PHP API</span>
-                        <span class="tag">MySQL</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- BaseUAM — Archives Scientifiques -->
-            <div class="project-card glass-panel" data-category="mobile">
-                <div>
-                    <div class="project-header">
-                        <span class="project-badge">Plateforme Web</span>
-                        <div class="project-links">
-                            <a href="https://baseuam.org" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title">BaseUAM — Archives Scientifiques</h3>
-                    <p class="project-desc">Plateforme d'archivage des mémoires, thèses et travaux de recherche de l'Université Abdou
-                        Moumouni : modélisation de la base (chercheurs, publications, laboratoires), backend PHP,
-                        recherche et administration.</p>
-                </div>
-                <div>
-                    <div class="project-metrics">
-                        <div class="metric">
-                            <span class="metric-val">baseuam.org</span>
-                            <span class="metric-key">En production</span>
-                        </div>
-                        <div class="metric">
-                            <span class="metric-val">UAM</span>
-                            <span class="metric-key">Client</span>
-                        </div>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="tag">PHP</span>
-                        <span class="tag">MySQL</span>
-                        <span class="tag">UI/UX</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Starconnect — Gestion des Revendeurs -->
-            <div class="project-card glass-panel" data-category="mobile">
-                <div>
-                    <div class="project-header">
-                        <span class="project-badge">Application Web</span>
-                        <div class="project-links">
-                            <a href="https://starconnect.store" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </div>
-                    <h3 class="project-title">Starconnect — Gestion des Revendeurs</h3>
-                    <p class="project-desc">Application web de gestion pour les revendeurs Internet Starlink : clients, abonnements, ventes et
-                        suivi opérationnel, réalisée de l'analyse des besoins à la mise en production.</p>
-                </div>
-                <div>
-                    <div class="project-metrics">
-                        <div class="metric">
-                            <span class="metric-val">starconnect.store</span>
-                            <span class="metric-key">En production</span>
-                        </div>
-                        <div class="metric">
-                            <span class="metric-val">Full stack</span>
-                            <span class="metric-key">Rôle</span>
-                        </div>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="tag">PHP</span>
-                        <span class="tag">MySQL</span>
-                        <span class="tag">UI/UX</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. Media & Interviews Section (Vidéos) -->
-    <section id="media" class="section-padding container">
-        <div class="section-header">
-            <span class="section-tag">// Media & Keynotes</span>
-            <h2 class="section-title">Interviews, Podcasts & Démonstrations</h2>
-        </div>
-
-        <div class="video-grid">
-            <!-- Video Item 1 -->
-            <div class="video-card glass-panel">
-                <div class="video-thumbnail" onclick="openVideoModal('videos/rtn.mp4')">
-                    <img src="images/video1-cover.png" alt="EduNiger sur RTN" class="video-cover">
-                    <div class="play-btn"><i class="fa-solid fa-play"></i></div>
-                </div>
-                <div class="video-info">
-                    <div class="video-meta">RTN — TÉLÉ NATIONALE • <span class="video-duration"
-                            data-src="videos/rtn.mp4">--:--</span></div>
-                    <h3 class="video-title">Présentation d'EduNiger sur RTN</h3>
-                    <p class="video-desc">Présentation du projet EduNiger, bibliothèque numérique nationale, sur la
-                        Télévision Nationale du Niger (RTN).</p>
-                </div>
-            </div>
-
-            <!-- Video Item 2 -->
-            <div class="video-card glass-panel">
-                <div class="video-thumbnail" onclick="openVideoModal('videos/rtl.mp4')">
-                    <img src="images/video2-cover.png" alt="EduNiger sur Labari RTL" class="video-cover">
-                    <div class="play-btn"><i class="fa-solid fa-play"></i></div>
-                </div>
-                <div class="video-info">
-                    <div class="video-meta">LABARI (RTL) • <span class="video-duration"
-                            data-src="videos/rtl.mp4">--:--</span></div>
-                    <h3 class="video-title">Présentation d'EduNiger sur Labari (RTL)</h3>
-                    <p class="video-desc">Présentation du projet EduNiger et de son assistant IA EDUNA sur la chaîne
-                        Labari (RTL).</p>
-                </div>
-            </div>
-
-            <!-- Video Item 3 -->
-            <div class="video-card glass-panel">
-                <div class="video-thumbnail" onclick="openVideoModal('videos/gemma.mp4')">
-                    <img src="images/video3-cover.png" alt="Démo EDUNA avec Gemma" class="video-cover">
-                    <div class="play-btn"><i class="fa-solid fa-play"></i></div>
-                </div>
-                <div class="video-info">
-                    <div class="video-meta">DÉMO LIVE • <span class="video-duration"
-                            data-src="videos/gemma.mp4">--:--</span></div>
-                    <h3 class="video-title">Démo d'EDUNA avec Gemma</h3>
-                    <p class="video-desc">Démonstration en direct de l'assistant IA EDUNA, propulsé par le modèle
-                        Gemma, interrogeant la bibliothèque numérique d'EduNiger.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5bis. Events Section -->
-    <section id="events" class="section-padding container">
-        <div class="section-header">
-            <span class="section-tag">// Timeline</span>
-            <h2 class="section-title">Événements & Participations</h2>
-        </div>
-
-        <div class="events-grid">
-            <!-- Event 1 -->
-            <div class="event-card glass-panel">
-                <div class="event-photo">
-                    <img src="images/event1.jpg" alt="Soutenance de Master 2">
-                </div>
-                <div class="event-info">
-                    <div class="event-date"><i class="fa-solid fa-calendar-days"></i> 09 Juillet 2026</div>
-                    <h3 class="event-title">Soutenance de Mémoire de Master 2</h3>
-                    <p class="event-desc">Soutenance officielle de mon projet de fin d'études sur l'IA souveraine du
-                        Niger, devant un jury académique.</p>
-                    <p class="event-comment"><i class="fa-solid fa-quote-left"></i> L'aboutissement de deux années de
-                        recherche et de travail acharné.</p>
-                </div>
-            </div>
-
-            <!-- Event 2 -->
-            <div class="event-card glass-panel">
-                <div class="event-photo">
-                    <img src="images/event2.jpg" alt="African Olympiad in AI 2026">
-                </div>
-                <div class="event-info">
-                    <div class="event-date"><i class="fa-solid fa-calendar-days"></i> Du 09 au 12 Avril 2026 —
-                        Sousse, Tunisie</div>
-                    <h3 class="event-title">African Olympiad in AI (AOAI)</h3>
-                    <p class="event-desc">Compétition panafricaine d'intelligence artificielle organisée à l'EPI
-                        Digital School de Sousse, en Tunisie. Nous avons représenté le Niger et remporté des
-                        médailles.</p>
-                    <p class="event-comment"><i class="fa-solid fa-quote-left"></i> Une immense fierté de représenter
-                        le Niger sur la scène africaine de l'IA.</p>
-                </div>
-            </div>
-
-            <!-- Event 3 -->
-            <div class="event-card glass-panel">
-                <div class="event-photo">
-                    <img src="images/event3.jpg" alt="Remise des médailles SIATEG 2026">
-                </div>
-                <div class="event-info">
-                    <div class="event-date"><i class="fa-solid fa-calendar-days"></i> Du 23 au 24 Juillet 2026</div>
-                    <h3 class="event-title">Remise des Médailles — SIATEG 2026</h3>
-                    <p class="event-desc">Cérémonie de remise des médailles obtenues à l'AOAI, organisée à l'occasion
-                        de la Semaine de l'Intelligence Artificielle et des Technologies Géospatiales (SIATeG 2026),
-                        organisée par Deep Learning IndabaX Niger à Niamey.</p>
-                    <p class="event-comment"><i class="fa-solid fa-quote-left"></i> Une reconnaissance officielle du
-                        travail accompli par toute l'équipe.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5ter. Certifications & Distinctions -->
-    <section id="certifications" class="section-padding container">
-        <div class="section-header">
-            <span class="section-tag">// Credentials</span>
-            <h2 class="section-title">Certifications & Distinctions</h2>
-        </div>
-
-        <div class="certs-grid">
-            <a class="cert-card glass-panel" href="https://academy.claude.com/verify/d7aa0788e2ed6c45d92f353d92fd7e80"
-                target="_blank" rel="noopener">
-                <div class="cert-icon"><i class="fa-solid fa-terminal"></i></div>
-                <div>
-                    <h3 class="cert-title">Claude Code in Action</h3>
-                    <p class="cert-org">Claude Academy (Anthropic) · Déc. 2026</p>
-                    <span class="cert-verify"><i class="fa-solid fa-circle-check"></i> Vérifier le badge</span>
-                </div>
+    <!-- Navigation -->
+    <header class="nav">
+        <div class="container nav-inner">
+            <a href="#top" class="brand">
+                <img src="images/photo.png" alt="" class="brand-photo">
+                <span>Aboubacar Hamidou Ridouane</span>
             </a>
-            <a class="cert-card glass-panel" href="https://academy.claude.com/verify/70f222b1bfdda6f3c6e45d7950030612"
-                target="_blank" rel="noopener">
-                <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
+            <nav class="nav-links" id="nav-links">
+                <a href="#projets" data-i18n="nav.projects">Projets</a>
+                <a href="#apropos" data-i18n="nav.about">À propos</a>
+                <a href="#experience" data-i18n="nav.experience">Expérience</a>
+                <a href="#competences" data-i18n="nav.skills">Compétences</a>
+                <a href="#formation" data-i18n="nav.education">Formation</a>
+                <a href="#medias" data-i18n="nav.media">Médias</a>
+                <a href="#contact" data-i18n="nav.contact">Contact</a>
+            </nav>
+            <div class="nav-tools">
+                <div class="lang-switch" role="group" aria-label="Langue">
+                    <button type="button" data-lang="fr" class="active">FR</button>
+                    <button type="button" data-lang="en">EN</button>
+                </div>
+                <button type="button" class="icon-btn" id="theme-toggle" aria-label="Changer de thème">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button type="button" class="icon-btn menu-btn" id="menu-toggle" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <!-- Hero -->
+        <section class="hero container">
+            <div class="hero-grid">
                 <div>
-                    <h3 class="cert-title">Claude Code 101</h3>
-                    <p class="cert-org">Claude Academy (Anthropic) · Déc. 2026</p>
-                    <span class="cert-verify"><i class="fa-solid fa-circle-check"></i> Vérifier le badge</span>
+                    <span class="badge"><span class="badge-dot"></span><span data-i18n="hero.badge">Disponible pour de
+                            nouvelles opportunités</span></span>
+                    <h1 class="hero-title" data-i18n="hero.title">Je conçois des solutions d'IA et des applications
+                        mobiles <span class="accent">utiles.</span></h1>
+                    <p class="hero-lead" data-i18n="hero.lead">Ingénieur IA &amp; Développeur Mobile, diplômé d'un
+                        Master en informatique. Je construis des modèles de langage adaptés aux réalités locales et je
+                        les intègre dans des applications Flutter et Android utilisées au quotidien.</p>
+                    <div class="hero-actions">
+                        <a href="#projets" class="btn btn-primary"><span data-i18n="hero.cta1">Voir mes
+                                projets</span> <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="cv/CV-Aboubacar-Hamidou-Ridouane.pdf" download class="btn btn-ghost cv-link"
+                            data-goatcounter-click="telechargement-cv"><i class="fa-solid fa-file-arrow-down"></i>
+                            <span data-i18n="hero.cta2">Télécharger mon CV</span></a>
+                    </div>
                 </div>
-            </a>
-            <div class="cert-card glass-panel">
-                <div class="cert-icon"><i class="fa-solid fa-brain"></i></div>
-                <div>
-                    <h3 class="cert-title">Comprendre l'Intelligence Artificielle</h3>
-                    <p class="cert-org">Passport to Earning Niger · Nov. 2026 · Score 100 %</p>
-                </div>
-            </div>
-            <div class="cert-card glass-panel">
-                <div class="cert-icon"><i class="fa-solid fa-scale-balanced"></i></div>
-                <div>
-                    <h3 class="cert-title">IA pour les Entreprises et Éthique</h3>
-                    <p class="cert-org">Passport to Earning Niger · Nov. 2026 · Score 100 %</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="awards-list glass-panel">
-            <div class="award-item">
-                <i class="fa-solid fa-medal"></i>
-                <div><strong>AOAI 2026 — Olympiades Africaines d'IA</strong>, Sousse (Tunisie) : membre de l'équipe du
-                    Niger, 8<sup>e</sup> place parmi 32 pays.</div>
-            </div>
-            <div class="award-item">
-                <i class="fa-solid fa-trophy"></i>
-                <div><strong>Premier prix</strong>, Salon des jeunes talents TIC — Job Dating 2025 (Swisscontact),
-                    projet EduNiger.</div>
-            </div>
-            <div class="award-item">
-                <i class="fa-solid fa-trophy"></i>
-                <div><strong>Premier prix</strong>, Colloque africain des mathématiques et applications (Niamey),
-                    projet Telesafe.</div>
-            </div>
-            <div class="award-item">
-                <i class="fa-solid fa-award"></i>
-                <div><strong>Lauréat de l'UAM</strong> pour le cycle Licence.</div>
-            </div>
-            <div class="award-item">
-                <i class="fa-solid fa-flag-checkered"></i>
-                <div><strong>Participations</strong> : Google Gemma 4 Good, compétitions Kaggle, SIATeG 2026 (Deep
-                    Learning IndabaX Niger).</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 6. Interactive Terminal CLI -->
-    <section id="terminal" class="section-padding container">
-        <div class="section-header">
-            <span class="section-tag">// Interactive Console</span>
-            <h2 class="section-title">Terminal Interactif AI</h2>
-        </div>
-
-        <div class="terminal-container">
-            <div class="terminal-header">
-                <div class="terminal-dots">
-                    <div class="dot dot-red"></div>
-                    <div class="dot dot-yellow"></div>
-                    <div class="dot dot-green"></div>
-                </div>
-                <div class="terminal-title">ridouane@ai-cluster:~ (zsh)</div>
-            </div>
-            <div class="terminal-body" id="terminal-body">
-                <div class="terminal-output">Bienvenue sur la console d'Aboubacar Hamidou Ridouane (AI System v3.4).
-                    Tapez <span style="color:var(--cyan-primary)">'help'</span> pour voir la liste des commandes
-                    disponibles.</div>
-            </div>
-            <div class="terminal-header" style="border-top: 1px solid var(--border-card); border-bottom: none;">
-                <div class="terminal-input-row" style="width: 100%;">
-                    <span class="prompt">guest@ridouane-ai:~$</span>
-                    <input type="text" id="terminal-input" class="terminal-input"
-                        placeholder="Tapez une commande (ex: skills, projects, contact)...">
+                <div class="hero-portrait">
+                    <img src="images/photo.png" alt="Aboubacar Hamidou Ridouane">
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- 7. Contact Section -->
-    <section id="contact" class="section-padding container">
-        <div class="contact-box glass-panel">
-            <span class="section-tag">// Connect</span>
-            <h2 class="section-title" style="margin-top: 12px; margin-bottom: 16px;">Initialisons un projet IA ou mobile
-                ensemble</h2>
-            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto 32px auto;">
-                Que vous recherchiez un ingénieur IA pour votre équipe, une expertise LLM & Computer Vision ou le
-                développement d'une application mobile.
-            </p>
-            <a href="https://wa.me/22780929440?text=Bonjour%20Ridouane%2C%20je%20souhaite%20discuter%20d%27un%20projet%20IA"
-                target="_blank" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> Envoyer un Message
-                Direct</a>
-
-            <a href="cv/CV-Aboubacar-Hamidou-Ridouane.pdf" download data-goatcounter-click="telechargement-cv" class="btn btn-secondary contact-cv-btn"><i class="fa-solid fa-file-arrow-down"></i>
-                Télécharger mon CV (PDF)</a>
-
-            <p class="contact-phone"><i class="fa-solid fa-phone"></i> +227 80 92 94 40</p>
-
-            <div class="social-links">
-                <a href="https://wa.me/22780929440" target="_blank" class="social-btn"><i
-                        class="fa-brands fa-whatsapp"></i></a>
-                <a href="https://github.com/Enaoudir" target="_blank" class="social-btn" aria-label="GitHub"><i
-                        class="fa-brands fa-github"></i></a>
-                <a href="https://www.kaggle.com/aboubacarhamidou" target="_blank" class="social-btn"
-                    aria-label="Kaggle"><i class="fa-brands fa-kaggle"></i></a>
-                <a href="https://linkedin.com" target="_blank" class="social-btn"><i
-                        class="fa-brands fa-linkedin-in"></i></a>
-                <a href="https://twitter.com" target="_blank" class="social-btn"><i
-                        class="fa-brands fa-x-twitter"></i></a>
-                <a href="mailto:aboubacarhamidouridouane@gmail.com" class="social-btn"><i
-                        class="fa-solid fa-envelope"></i></a>
+            <div class="pillars">
+                <div class="pillar"><span class="pillar-num">01</span>
+                    <h3 data-i18n="pillar1.t">IA &amp; LLM</h3>
+                    <p data-i18n="pillar1.d">NLP, fine-tuning, RAG</p>
+                </div>
+                <div class="pillar"><span class="pillar-num">02</span>
+                    <h3 data-i18n="pillar2.t">Mobile</h3>
+                    <p data-i18n="pillar2.d">Flutter, Android natif</p>
+                </div>
+                <div class="pillar"><span class="pillar-num">03</span>
+                    <h3 data-i18n="pillar3.t">Backend &amp; Web</h3>
+                    <p data-i18n="pillar3.d">API REST, PHP, MySQL</p>
+                </div>
+                <div class="pillar"><span class="pillar-num">04</span>
+                    <h3 data-i18n="pillar4.t">Data</h3>
+                    <p data-i18n="pillar4.d">Préparation, modèles, Kaggle</p>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <p>© 2026 ABOUBACAR HAMIDOU Ridouane • Ingénieur IA & Développeur Mobile.</p>
+        <!-- 01 Projets -->
+        <section id="projets" class="section container">
+            <div class="section-head">
+                <span class="eyebrow" data-i18n="projects.eyebrow">01 — Réalisations</span>
+                <h2 class="section-title" data-i18n="projects.title">Intelligence artificielle, applications mobiles
+                    et plateformes web.</h2>
+            </div>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all"><span data-i18n="filter.all">Tous</span> <span
+                        class="count"></span></button>
+                <button class="filter" data-filter="ia"><span data-i18n="filter.ai">IA</span> <span
+                        class="count"></span></button>
+                <button class="filter" data-filter="mobile"><span data-i18n="filter.mobile">Mobile</span> <span
+                        class="count"></span></button>
+                <button class="filter" data-filter="web"><span data-i18n="filter.web">Web</span> <span
+                        class="count"></span></button>
+            </div>
+
+            <div class="projects">
+                <article class="project" data-category="ia">
+                    <span class="project-meta" data-i18n="p1.meta">01 · IA · Mémoire de Master</span>
+                    <h3 class="project-title" data-i18n="p1.title">IA souveraine du Niger</h3>
+                    <p class="project-tagline" data-i18n="p1.tag">Poser des questions en langage naturel sur les
+                        données socio-économiques du pays.</p>
+                    <ul class="project-points">
+                        <li data-i18n="p1.b1">Corpus construit à partir des données de l'INS du Niger</li>
+                        <li data-i18n="p1.b2">Fine-tuning d'un modèle de langage open source</li>
+                        <li data-i18n="p1.b3">Réponses précises et contextualisées</li>
+                    </ul>
+                    <div class="tags"><span>Python</span><span>Transformers</span><span>Hugging Face</span></div>
+                </article>
+
+                <article class="project" data-category="ia">
+                    <span class="project-meta" data-i18n="p2.meta">02 · IA · Assistant conversationnel</span>
+                    <h3 class="project-title">Eduna</h3>
+                    <p class="project-tagline" data-i18n="p2.tag">L'assistant IA de la bibliothèque numérique
+                        EduNiger.</p>
+                    <ul class="project-points">
+                        <li data-i18n="p2.b1">Interroge textes, PDF, images et audio</li>
+                        <li data-i18n="p2.b2">Basé sur le modèle Gemma</li>
+                        <li data-i18n="p2.b3">Intégré aux applications web et mobile</li>
+                    </ul>
+                    <div class="tags"><span>Gemma</span><span>NLP</span><span>API REST</span></div>
+                    <button class="link-btn" onclick="openVideoModal('videos/gemma.mp4')"><i
+                            class="fa-solid fa-circle-play"></i> <span data-i18n="p.demo">Voir la démo</span></button>
+                </article>
+
+                <article class="project" data-category="mobile">
+                    <span class="project-meta" data-i18n="p3.meta">03 · Mobile · Université</span>
+                    <h3 class="project-title">CAT-INNOV</h3>
+                    <p class="project-tagline" data-i18n="p3.tag">La gestion des mémoires des étudiants de l'UAM,
+                        dans une application.</p>
+                    <ul class="project-points">
+                        <li data-i18n="p3.b1">Authentification et activation du profil étudiant</li>
+                        <li data-i18n="p3.b2">Soumission de mémoires, actualités, notifications</li>
+                        <li data-i18n="p3.b3">Rôles étudiant, encadreur et administrateur</li>
+                    </ul>
+                    <div class="tags"><span>Flutter</span><span>PHP API</span><span>MySQL</span></div>
+                </article>
+
+                <article class="project" data-category="mobile web">
+                    <span class="project-meta" data-i18n="p4.meta">04 · Éducation · Web &amp; mobile</span>
+                    <h3 class="project-title">EduNiger</h3>
+                    <p class="project-tagline" data-i18n="p4.tag">Une bibliothèque numérique éducative, gratuite et
+                        accessible.</p>
+                    <ul class="project-points">
+                        <li data-i18n="p4.b1">Application web et applications mobiles</li>
+                        <li data-i18n="p4.b2">Interfaces pour les adhérents et l'administration</li>
+                        <li data-i18n="p4.b3">Premier prix Job Dating 2025 (Swisscontact)</li>
+                    </ul>
+                    <div class="tags"><span>Flutter</span><span>PHP</span><span>MySQL</span></div>
+                    <a class="link-btn" href="https://eduniger.com" target="_blank" rel="noopener"><span
+                            data-i18n="p.visit">Voir le site</span> <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <article class="project" data-category="web">
+                    <span class="project-meta" data-i18n="p5.meta">05 · Web · Recherche universitaire</span>
+                    <h3 class="project-title">BaseUAM</h3>
+                    <p class="project-tagline" data-i18n="p5.tag">Les archives scientifiques de l'Université Abdou
+                        Moumouni.</p>
+                    <ul class="project-points">
+                        <li data-i18n="p5.b1">Mémoires, thèses et travaux de recherche</li>
+                        <li data-i18n="p5.b2">Modélisation de la base de données</li>
+                        <li data-i18n="p5.b3">Recherche, consultation et administration</li>
+                    </ul>
+                    <div class="tags"><span>PHP</span><span>MySQL</span></div>
+                    <a class="link-btn" href="https://baseuam.org" target="_blank" rel="noopener"><span
+                            data-i18n="p.visit">Voir le site</span> <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <article class="project" data-category="web">
+                    <span class="project-meta" data-i18n="p6.meta">06 · Web · Gestion commerciale</span>
+                    <h3 class="project-title">Starconnect</h3>
+                    <p class="project-tagline" data-i18n="p6.tag">La gestion des revendeurs Internet Starlink.</p>
+                    <ul class="project-points">
+                        <li data-i18n="p6.b1">Clients, abonnements et ventes</li>
+                        <li data-i18n="p6.b2">Suivi opérationnel centralisé</li>
+                        <li data-i18n="p6.b3">De l'analyse des besoins à la production</li>
+                    </ul>
+                    <div class="tags"><span>PHP</span><span>MySQL</span><span>UI/UX</span></div>
+                    <a class="link-btn" href="https://starconnect.store" target="_blank" rel="noopener"><span
+                            data-i18n="p.visit">Voir le site</span> <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <article class="project" data-category="mobile">
+                    <span class="project-meta" data-i18n="p7.meta">07 · Mobile · Sécurité</span>
+                    <h3 class="project-title">Telesafe</h3>
+                    <p class="project-tagline" data-i18n="p7.tag">Retrouver son smartphone après un vol ou une
+                        perte.</p>
+                    <ul class="project-points">
+                        <li data-i18n="p7.b1">Localisation et sécurisation du téléphone</li>
+                        <li data-i18n="p7.b2">Premier prix, Colloque africain des mathématiques et applications</li>
+                    </ul>
+                    <div class="tags"><span>Mobile</span><span data-i18n="p7.tag2">Sécurité</span></div>
+                </article>
+
+                <article class="project" data-category="web mobile">
+                    <span class="project-meta" data-i18n="p8.meta">08 · Web &amp; mobile · Éducation</span>
+                    <h3 class="project-title">Fastpv</h3>
+                    <p class="project-tagline" data-i18n="p8.tag">L'automatisation des notes dans une université, un
+                        institut ou une école.</p>
+                    <ul class="project-points">
+                        <li data-i18n="p8.b1">Plateforme web et application mobile</li>
+                        <li data-i18n="p8.b2">Gestion automatisée des notes</li>
+                    </ul>
+                    <div class="tags"><span>Web</span><span>Mobile</span></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 02 À propos -->
+        <section id="apropos" class="section container">
+            <div class="split">
+                <div class="section-head">
+                    <span class="eyebrow" data-i18n="about.eyebrow">02 — À propos</span>
+                    <h2 class="section-title" data-i18n="about.title">L'IA au service de produits concrets.</h2>
+                </div>
+                <div class="prose">
+                    <p data-i18n="about.p1">Depuis 2021, je conçois et je développe des applications mobiles et web
+                        au sein d'Edu Niger, la bibliothèque numérique éducative que j'ai cofondée. C'est là que j'ai
+                        créé Eduna, son assistant IA.</p>
+                    <p data-i18n="about.p2">Mon Master en informatique, obtenu avec la mention Bien, m'a permis
+                        d'aller plus loin : j'ai entraîné un modèle de langage sur les données de l'Institut National
+                        de la Statistique du Niger. Je m'intéresse aux solutions d'IA adaptées au contexte africain,
+                        et je partage ce que j'apprends avec les étudiants et sur YouTube.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 Expérience -->
+        <section id="experience" class="section container">
+            <div class="section-head">
+                <span class="eyebrow" data-i18n="exp.eyebrow">03 — Expérience</span>
+                <h2 class="section-title" data-i18n="exp.title">Parcours professionnel.</h2>
+            </div>
+            <div class="timeline">
+                <div class="tl-item">
+                    <div class="tl-date" data-i18n="exp1.date">2021 — Aujourd'hui</div>
+                    <div>
+                        <h3 class="tl-title" data-i18n="exp1.title">Cofondateur, Développeur IA &amp; Mobile · Edu
+                            Niger</h3>
+                        <p class="tl-desc" data-i18n="exp1.desc">Conception et développement des produits d'Edu Niger,
+                            de l'IA aux applications mobiles.</p>
+                        <ul class="tl-points">
+                            <li data-i18n="exp1.b1">Conception de l'assistant IA Eduna : données, fine-tuning,
+                                évaluation et prompts</li>
+                            <li data-i18n="exp1.b2">Applications mobiles Flutter et Android natif (MVC / MVVM)</li>
+                            <li data-i18n="exp1.b3">API REST PHP et bases de données MySQL</li>
+                            <li data-i18n="exp1.b4">Tests, débogage, documentation et mise en production</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-date">2024 — 2025</div>
+                    <div>
+                        <h3 class="tl-title" data-i18n="exp2.title">Mentor en informatique · FAST, Université Abdou
+                            Moumouni</h3>
+                        <p class="tl-desc" data-i18n="exp2.desc">Accompagnement d'étudiants en Flutter, bases de
+                            données, API et algorithmique ; encadrement de projets et formation à Git.</p>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-date" data-i18n="exp3.date">2023 — Aujourd'hui</div>
+                    <div>
+                        <h3 class="tl-title" data-i18n="exp3.title">Créateur de contenus tech · YouTube Edu Niger</h3>
+                        <p class="tl-desc" data-i18n="exp3.desc">Vidéos de vulgarisation et formations en informatique
+                            et en technologie.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 Compétences -->
+        <section id="competences" class="section container">
+            <div class="section-head">
+                <span class="eyebrow" data-i18n="skills.eyebrow">04 — Compétences</span>
+                <h2 class="section-title" data-i18n="skills.title">Ce que j'apporte à une équipe.</h2>
+            </div>
+            <div class="skills">
+                <div class="skill-group">
+                    <h3 data-i18n="skills.ai">IA &amp; NLP</h3>
+                    <div class="tags">
+                        <span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>Hugging Face</span>
+                        <span>Transformers</span><span>LLM</span><span>LoRA / PEFT</span><span>RAG</span>
+                        <span>Prompt engineering</span><span>Embeddings</span><span>scikit-learn</span>
+                        <span data-i18n="skills.cv">Vision par ordinateur</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Mobile</h3>
+                    <div class="tags">
+                        <span>Flutter</span><span>Dart</span><span>Android (Java)</span><span>MVC / MVVM</span>
+                        <span>Clean Architecture</span><span>SQLite</span><span>Notifications</span>
+                        <span data-i18n="skills.auth">Authentification</span><span>UI/UX</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3 data-i18n="skills.backend">Backend &amp; données</h3>
+                    <div class="tags">
+                        <span>API REST</span><span>PHP</span><span>MySQL</span><span>PostgreSQL</span>
+                        <span>Oracle</span><span>SQL</span><span data-i18n="skills.model">Modélisation de
+                            données</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Web</h3>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>WordPress</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3 data-i18n="skills.tools">Outils</h3>
+                    <div class="tags">
+                        <span>Git / GitHub</span><span>Kaggle</span><span>Claude Code</span>
+                        <span data-i18n="skills.debug">Tests &amp; débogage</span><span data-i18n="skills.iot">IoT
+                            &amp; robotique</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3 data-i18n="skills.lang">Langues</h3>
+                    <div class="tags">
+                        <span data-i18n="skills.fr">Français · courant</span>
+                        <span data-i18n="skills.en">Anglais · technique</span>
+                        <span data-i18n="skills.zarma">Zarma · langue maternelle</span>
+                        <span data-i18n="skills.hausa">Haoussa · bon niveau</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05 Formation & certifications -->
+        <section id="formation" class="section container">
+            <div class="section-head">
+                <span class="eyebrow" data-i18n="edu.eyebrow">05 — Formation</span>
+                <h2 class="section-title" data-i18n="edu.title">Diplômes, certifications et distinctions.</h2>
+            </div>
+
+            <div class="edu-grid">
+                <div class="card">
+                    <span class="card-kicker">Master · 2026</span>
+                    <h3 data-i18n="edu.ifa">Informatique Fondamentale et Appliquée (IFA)</h3>
+                    <p class="muted">Université Abdou Moumouni de Niamey</p>
+                    <p data-i18n="edu1.desc">Mention Bien. Spécialité intelligence artificielle ; mémoire sur un
+                        modèle de langage entraîné sur les données de l'INS.</p>
+                </div>
+                <div class="card">
+                    <span class="card-kicker" data-i18n="edu2.kicker">Licence · 2023</span>
+                    <h3 data-i18n="edu.ifa">Informatique Fondamentale et Appliquée (IFA)</h3>
+                    <p class="muted">Université Abdou Moumouni de Niamey</p>
+                    <p data-i18n="edu2.desc">Mention Assez Bien. Lauréat de l'UAM pour le cycle Licence.</p>
+                </div>
+            </div>
+
+            <h3 class="sub-title" data-i18n="certs.title">Certifications</h3>
+            <div class="list">
+                <a class="list-row" href="https://academy.claude.com/verify/d7aa0788e2ed6c45d92f353d92fd7e80"
+                    target="_blank" rel="noopener">
+                    <span class="list-main">Claude Code in Action</span>
+                    <span class="list-sub">Claude Academy (Anthropic)</span>
+                    <span class="list-date" data-i18n="date.dec26">Déc. 2026</span>
+                    <span class="list-link"><span data-i18n="certs.verify">Vérifier</span> <i
+                            class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </a>
+                <a class="list-row" href="https://academy.claude.com/verify/70f222b1bfdda6f3c6e45d7950030612"
+                    target="_blank" rel="noopener">
+                    <span class="list-main">Claude Code 101</span>
+                    <span class="list-sub">Claude Academy (Anthropic)</span>
+                    <span class="list-date" data-i18n="date.dec26">Déc. 2026</span>
+                    <span class="list-link"><span data-i18n="certs.verify">Vérifier</span> <i
+                            class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </a>
+                <div class="list-row">
+                    <span class="list-main" data-i18n="cert3">Comprendre l'Intelligence Artificielle</span>
+                    <span class="list-sub" data-i18n="cert.p2e">Passport to Earning Niger · score 100&nbsp;%</span>
+                    <span class="list-date" data-i18n="date.nov26">Nov. 2026</span>
+                    <span class="list-link"></span>
+                </div>
+                <div class="list-row">
+                    <span class="list-main" data-i18n="cert4">IA pour les Entreprises et Éthique</span>
+                    <span class="list-sub" data-i18n="cert.p2e">Passport to Earning Niger · score 100&nbsp;%</span>
+                    <span class="list-date" data-i18n="date.nov26">Nov. 2026</span>
+                    <span class="list-link"></span>
+                </div>
+            </div>
+
+            <h3 class="sub-title" data-i18n="awards.title">Distinctions</h3>
+            <ul class="awards">
+                <li><strong>AOAI 2026</strong> <span data-i18n="award1">Olympiades Africaines d'IA, Sousse (Tunisie) :
+                        membre de l'équipe du Niger, 8<sup>e</sup> place parmi 32 pays.</span></li>
+                <li><strong data-i18n="award.first">Premier prix</strong> <span data-i18n="award2">Salon des jeunes
+                        talents TIC, Job Dating 2025 (Swisscontact), projet EduNiger.</span></li>
+                <li><strong data-i18n="award.first">Premier prix</strong> <span data-i18n="award3">Colloque africain
+                        des mathématiques et applications (Niamey), projet Telesafe.</span></li>
+                <li><strong data-i18n="award.laureate">Lauréat de l'UAM</strong> <span data-i18n="award4">Cycle
+                        Licence.</span></li>
+                <li><strong data-i18n="award.part">Participations</strong> <span data-i18n="award5">Google Gemma 4
+                        Good, compétitions Kaggle, SIATeG 2026 (Deep Learning IndabaX Niger).</span></li>
+            </ul>
+        </section>
+
+        <!-- 06 Médias & événements -->
+        <section id="medias" class="section container">
+            <div class="section-head">
+                <span class="eyebrow" data-i18n="media.eyebrow">06 — Médias &amp; événements</span>
+                <h2 class="section-title" data-i18n="media.title">Interviews, démonstrations et rencontres.</h2>
+            </div>
+
+            <div class="media-grid">
+                <button class="media-card" onclick="openVideoModal('videos/rtn.mp4')">
+                    <span class="media-thumb"><img src="images/video1-cover.png" alt="" loading="lazy"><span
+                            class="play"><i class="fa-solid fa-play"></i></span></span>
+                    <span class="media-meta">RTN · <span class="video-duration"
+                            data-src="videos/rtn.mp4">--:--</span></span>
+                    <span class="media-title" data-i18n="v1.title">Présentation d'EduNiger sur la Télévision
+                        Nationale</span>
+                </button>
+                <button class="media-card" onclick="openVideoModal('videos/rtl.mp4')">
+                    <span class="media-thumb"><img src="images/video2-cover.png" alt="" loading="lazy"><span
+                            class="play"><i class="fa-solid fa-play"></i></span></span>
+                    <span class="media-meta">Labari (RTL) · <span class="video-duration"
+                            data-src="videos/rtl.mp4">--:--</span></span>
+                    <span class="media-title" data-i18n="v2.title">EduNiger et son assistant IA Eduna sur
+                        Labari</span>
+                </button>
+                <button class="media-card" onclick="openVideoModal('videos/gemma.mp4')">
+                    <span class="media-thumb"><img src="images/video3-cover.png" alt="" loading="lazy"><span
+                            class="play"><i class="fa-solid fa-play"></i></span></span>
+                    <span class="media-meta"><span data-i18n="v3.meta">Démo</span> · <span class="video-duration"
+                            data-src="videos/gemma.mp4">--:--</span></span>
+                    <span class="media-title" data-i18n="v3.title">Démo d'Eduna, propulsé par Gemma</span>
+                </button>
+            </div>
+
+            <div class="events">
+                <div class="event">
+                    <img src="images/event1.jpg" alt="" loading="lazy">
+                    <div>
+                        <span class="card-kicker" data-i18n="ev1.date">9 juillet 2026 · Niamey</span>
+                        <h3 data-i18n="ev1.title">Soutenance du mémoire de Master</h3>
+                        <p data-i18n="ev1.desc">Présentation de mon modèle d'IA entraîné sur les données de l'INS du
+                            Niger, devant le jury de l'Université Abdou Moumouni.</p>
+                    </div>
+                </div>
+                <div class="event">
+                    <img src="images/event2.jpg" alt="" loading="lazy">
+                    <div>
+                        <span class="card-kicker" data-i18n="ev2.date">9 — 12 avril 2026 · Sousse, Tunisie</span>
+                        <h3 data-i18n="ev2.title">Olympiades Africaines d'IA (AOAI)</h3>
+                        <p data-i18n="ev2.desc">Compétition panafricaine d'intelligence artificielle, où j'ai
+                            représenté le Niger avec l'équipe nationale.</p>
+                    </div>
+                </div>
+                <div class="event no-photo">
+                    <div class="event-icon"><i class="fa-solid fa-medal"></i></div>
+                    <div>
+                        <span class="card-kicker" data-i18n="ev3.date">23 — 24 juillet 2026 · Niamey</span>
+                        <h3>SIATeG 2026</h3>
+                        <p data-i18n="ev3.desc">Semaine de l'Intelligence Artificielle et des Technologies
+                            Géospatiales (Deep Learning IndabaX Niger), avec la remise des médailles de l'AOAI.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 07 Terminal -->
+        <section id="terminal" class="section container">
+            <div class="section-head">
+                <span class="eyebrow" data-i18n="term.eyebrow">07 — Console</span>
+                <h2 class="section-title" data-i18n="term.title">Pour les curieux : explorez en ligne de
+                    commande.</h2>
+            </div>
+            <div class="terminal">
+                <div class="terminal-bar">
+                    <span></span><span></span><span></span>
+                    <em>guest@ridouane ~</em>
+                </div>
+                <div class="terminal-body" id="terminal-body">
+                    <div class="terminal-line muted" data-i18n="term.welcome">Tapez <b>help</b> pour voir les
+                        commandes disponibles.</div>
+                </div>
+                <div class="terminal-input-row">
+                    <span class="prompt">$</span>
+                    <input type="text" id="terminal-input" autocomplete="off" spellcheck="false"
+                        aria-label="Commande" placeholder="help">
+                </div>
+            </div>
+        </section>
+
+        <!-- 08 Contact -->
+        <section id="contact" class="section container">
+            <div class="contact">
+                <span class="eyebrow" data-i18n="contact.eyebrow">08 — Contact</span>
+                <h2 class="contact-title" data-i18n="contact.title">Un projet, un poste, une idée ? <span
+                        class="accent">Parlons-en.</span></h2>
+                <p class="hero-lead" data-i18n="contact.lead">Entreprises, recruteurs, universités et porteurs de
+                    projets : je réponds rapidement sur WhatsApp et par email.</p>
+                <div class="hero-actions center">
+                    <a href="https://wa.me/22780929440" target="_blank" rel="noopener" class="btn btn-primary"><i
+                            class="fa-brands fa-whatsapp"></i> <span data-i18n="contact.cta">Écrire sur
+                            WhatsApp</span></a>
+                    <a href="mailto:aboubacarhamidouridouane@gmail.com" class="btn btn-ghost"><i
+                            class="fa-solid fa-envelope"></i> Email</a>
+                    <a href="cv/CV-Aboubacar-Hamidou-Ridouane.pdf" download class="btn btn-ghost cv-link"
+                        data-goatcounter-click="telechargement-cv"><i class="fa-solid fa-file-arrow-down"></i>
+                        <span data-i18n="hero.cta2">Télécharger mon CV</span></a>
+                </div>
+                <div class="contact-details">
+                    <span><i class="fa-solid fa-phone"></i> +227 80 92 94 40</span>
+                    <span><i class="fa-solid fa-location-dot"></i> Niamey, Niger</span>
+                </div>
+                <div class="socials">
+                    <a href="https://github.com/Enaoudir" target="_blank" rel="noopener" aria-label="GitHub"><i
+                            class="fa-brands fa-github"></i></a>
+                    <a href="https://www.kaggle.com/aboubacarhamidou" target="_blank" rel="noopener"
+                        aria-label="Kaggle"><i class="fa-brands fa-kaggle"></i></a>
+                    <a href="https://huggingface.co/Enaoudir" target="_blank" rel="noopener"
+                        aria-label="Hugging Face">HF</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>© 2026 Aboubacar Hamidou Ridouane</span>
+            <span data-i18n="footer.role">Ingénieur IA &amp; Développeur Mobile · Niamey</span>
         </div>
     </footer>
 
-    <!-- Video Modal Lightbox Container -->
-    <div class="modal" id="video-modal">
+    <!-- Lecteur vidéo -->
+    <div class="modal" id="video-modal" onclick="if (event.target === this) closeVideoModal()">
         <div class="modal-content">
-            <span class="modal-close" onclick="closeVideoModal()">&times;</span>
-            <video id="modal-video" width="100%" height="100%" controls></video>
+            <button class="modal-close" onclick="closeVideoModal()" aria-label="Fermer">&times;</button>
+            <video id="modal-video" controls></video>
         </div>
     </div>
 
-    <!-- Custom JavaScript -->
-    <script src="script.js?v=4"></script>
+    <script src="i18n.js?v=7"></script>
+    <script src="script.js?v=7"></script>
 
     <!-- Statistiques de visites (GoatCounter, sans cookies) -->
     <script data-goatcounter="https://ridouane.goatcounter.com/count"
