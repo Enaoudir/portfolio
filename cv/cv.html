@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CV - Aboubacar Hamidou Ridouane - Ingénieur IA & Développeur Mobile</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 14mm 15mm;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
+            font-size: 9.6pt;
+            line-height: 1.38;
+            color: #111;
+            max-width: 180mm;
+            margin: 0 auto;
+        }
+
+        a {
+            color: #111;
+            text-decoration: none;
+        }
+
+        header {
+            border-bottom: 1.5pt solid #111;
+            padding-bottom: 6pt;
+            margin-bottom: 8pt;
+        }
+
+        h1 {
+            font-size: 20pt;
+            letter-spacing: 0.5pt;
+            text-transform: uppercase;
+        }
+
+        .title {
+            font-size: 11.5pt;
+            font-weight: bold;
+            margin-top: 1pt;
+        }
+
+        .contact {
+            margin-top: 4pt;
+            font-size: 9pt;
+            color: #333;
+        }
+
+        h2 {
+            font-size: 10.5pt;
+            text-transform: uppercase;
+            letter-spacing: 0.8pt;
+            border-bottom: 0.6pt solid #888;
+            padding-bottom: 1.5pt;
+            margin: 9pt 0 4pt;
+        }
+
+        .item {
+            margin-bottom: 5pt;
+            break-inside: avoid;
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            gap: 10pt;
+        }
+
+        .row strong {
+            font-size: 10pt;
+        }
+
+        .date {
+            white-space: nowrap;
+            color: #333;
+        }
+
+        .sub {
+            font-style: italic;
+            color: #333;
+        }
+
+        ul {
+            margin: 1.5pt 0 0 12pt;
+        }
+
+        li {
+            margin-bottom: 0.8pt;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: 38mm 1fr;
+            row-gap: 2pt;
+        }
+
+        .skills dt {
+            font-weight: bold;
+        }
+
+        p.profile {
+            text-align: justify;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Aboubacar Hamidou Ridouane</h1>
+        <div class="title">Ingénieur IA &amp; Développeur Mobile</div>
+        <div class="contact">
+            Niamey, Niger · +227 80 92 94 40 · aboubacarhamidouridouane@gmail.com<br>
+            Portfolio : ridouane.eduniger.com · github.com/Enaoudir · huggingface.co/Enaoudir ·
+            kaggle.com/aboubacarhamidou
+        </div>
+    </header>
+
+    <h2>Profil</h2>
+    <p class="profile">
+        Titulaire d'un Master en Informatique Fondamentale et Appliquée (Université Abdou Moumouni, mention Bien,
+        2026), je conçois des solutions d'intelligence artificielle (LLM, NLP, fine-tuning) et je les intègre dans des
+        applications mobiles et web. Cofondateur d'Edu Niger, bibliothèque numérique éducative, j'ai développé son
+        assistant IA Eduna. Membre de l'équipe du Niger aux Olympiades Africaines d'IA (AOAI 2026).
+    </p>
+
+    <h2>Compétences</h2>
+    <dl class="skills">
+        <dt>IA &amp; NLP</dt>
+        <dd>Python, PyTorch, TensorFlow, Hugging Face Transformers, LLM, fine-tuning (LoRA, PEFT), RAG, prompt
+            engineering, embeddings, scikit-learn, vision par ordinateur</dd>
+        <dt>Développement mobile</dt>
+        <dd>Flutter / Dart, Android natif (Java), architectures MVC / MVVM / Clean Architecture, SQLite,
+            authentification, notifications, UI/UX mobile</dd>
+        <dt>Backend &amp; données</dt>
+        <dd>API REST (PHP), MySQL, PostgreSQL, Oracle, modélisation de bases de données</dd>
+        <dt>Web</dt>
+        <dd>HTML, CSS, JavaScript, PHP, WordPress</dd>
+        <dt>Outils &amp; méthodes</dt>
+        <dd>Git / GitHub, Kaggle, Claude Code, tests et débogage, documentation technique, IoT et robotique</dd>
+    </dl>
+
+    <h2>Expérience professionnelle</h2>
+    <div class="item">
+        <div class="row"><strong>Cofondateur, Développeur IA &amp; Mobile</strong><span class="date">2021 –
+                présent</span></div>
+        <div class="sub">Edu Niger (eduniger.com), Niamey</div>
+        <ul>
+            <li>Conception d'Eduna, assistant IA d'EduNiger : préparation des données, fine-tuning d'un modèle open
+                source, évaluation, optimisation des prompts et intégration via API REST.</li>
+            <li>Développement d'applications mobiles Flutter et Android natif : authentification, gestion de données,
+                notifications, architecture MVC / MVVM.</li>
+            <li>Conception d'API REST PHP et de bases MySQL pour des plateformes web et mobiles.</li>
+            <li>Analyse des besoins, tests, débogage, documentation et déploiement en production.</li>
+        </ul>
+    </div>
+    <div class="item">
+        <div class="row"><strong>Mentor en informatique</strong><span class="date">2024 – 2025</span></div>
+        <div class="sub">FAST, Université Abdou Moumouni de Niamey</div>
+        <ul>
+            <li>Accompagnement d'étudiants en Flutter, bases de données, API et algorithmique.</li>
+            <li>Encadrement de projets ; formation aux bonnes pratiques de programmation et à Git.</li>
+        </ul>
+    </div>
+    <div class="item">
+        <div class="row"><strong>Créateur de contenus tech</strong><span class="date">2023 – présent</span></div>
+        <div class="sub">Chaîne YouTube Edu Niger</div>
+        <ul>
+            <li>Vidéos de vulgarisation et formations en informatique et en technologie.</li>
+        </ul>
+    </div>
+
+    <h2>Projets</h2>
+    <div class="item">
+        <div class="row"><strong>IA souveraine sur les données de l'INS Niger</strong><span class="date">Mémoire de
+                Master</span></div>
+        <div class="sub">Python, Transformers, Hugging Face</div>
+        <ul>
+            <li>Corpus construit à partir des données de l'Institut National de la Statistique (collecte, nettoyage,
+                tokenisation) et fine-tuning d'un modèle de langage pour répondre en langage naturel sur les données
+                socio-économiques du Niger.</li>
+        </ul>
+    </div>
+    <div class="item">
+        <div class="row"><strong>Eduna – Assistant IA d'EduNiger</strong><span class="date">eduniger.com</span>
+        </div>
+        <div class="sub">Gemma, NLP, fine-tuning, API REST</div>
+        <ul>
+            <li>Assistant conversationnel qui interroge le fonds documentaire de la bibliothèque (textes, PDF, images,
+                audio), intégré aux applications web et mobile.</li>
+        </ul>
+    </div>
+    <div class="item">
+        <div class="row"><strong>CAT-INNOV – Application mobile universitaire</strong><span class="date">Flutter
+            </span></div>
+        <div class="sub">Flutter / Dart, API REST PHP, MySQL, architecture MVC</div>
+        <ul>
+            <li>Gestion des mémoires des étudiants de l'UAM : authentification, activation de profil, soumission de
+                mémoires, actualités, notifications, upload de fichiers, rôles étudiant / encadreur / admin.</li>
+        </ul>
+    </div>
+    <div class="item">
+        <div class="row"><strong>EduNiger – Bibliothèque numérique</strong><span class="date">Web &amp;
+                mobile</span></div>
+        <ul>
+            <li>Bibliothèque en ligne gratuite : application web, application mobile pour les adhérents et pour
+                l'administration.</li>
+        </ul>
+    </div>
+    <div class="item">
+        <div class="row"><strong>Autres réalisations</strong></div>
+        <ul>
+            <li><strong>BaseUAM</strong> (baseuam.org) : plateforme d'archivage des mémoires et thèses de l'UAM
+                (PHP, base de données).</li>
+            <li><strong>Starconnect</strong> (starconnect.store) : gestion des revendeurs Internet Starlink
+                (clients, abonnements, ventes).</li>
+            <li><strong>Telesafe</strong> : système pour retrouver un smartphone après vol ou perte.</li>
+            <li><strong>Fastpv</strong> : automatisation de la gestion des notes (web et mobile).</li>
+        </ul>
+    </div>
+
+    <h2>Formation</h2>
+    <div class="item">
+        <div class="row"><strong>Master Informatique Fondamentale et Appliquée (IFA)</strong><span
+                class="date">2026</span></div>
+        <div class="sub">Université Abdou Moumouni de Niamey · mention Bien · spécialité Intelligence Artificielle
+        </div>
+    </div>
+    <div class="item">
+        <div class="row"><strong>Licence Informatique Fondamentale et Appliquée</strong><span
+                class="date">2023</span></div>
+        <div class="sub">Université Abdou Moumouni de Niamey · mention Assez Bien · lauréat de l'UAM</div>
+    </div>
+    <div class="item">
+        <div class="row"><strong>Baccalauréat série D</strong><span class="date">2020</span></div>
+        <div class="sub">CES Hima Yankori, Niamey</div>
+    </div>
+
+    <h2>Certifications</h2>
+    <ul>
+        <li>Claude Code in Action – Claude Academy (Anthropic), décembre 2026</li>
+        <li>Claude Code 101 – Claude Academy (Anthropic), décembre 2026</li>
+        <li>Comprendre l'Intelligence Artificielle – Passport to Earning Niger, novembre 2026 (score 100 %)</li>
+        <li>IA pour les Entreprises et Éthique – Passport to Earning Niger, novembre 2026 (score 100 %)</li>
+    </ul>
+
+    <h2>Distinctions &amp; événements</h2>
+    <ul>
+        <li>Olympiades Africaines d'IA (AOAI 2026), Sousse, Tunisie : membre de l'équipe du Niger, 8<sup>e</sup>
+            place parmi 32 pays.</li>
+        <li>Premier prix, Salon des jeunes talents TIC – Job Dating 2025 (Swisscontact), projet EduNiger.</li>
+        <li>Premier prix, Colloque africain des mathématiques et applications, Niamey, projet Telesafe.</li>
+        <li>Participant : compétition Google Gemma 4 Good, compétitions Kaggle, SIATeG 2026 (Deep Learning IndabaX
+            Niger).</li>
+    </ul>
+
+    <h2>Langues</h2>
+    <p>Français : courant · Anglais : technique · Zarma : langue maternelle · Haoussa : bon niveau</p>
+</body>
+
+</html>

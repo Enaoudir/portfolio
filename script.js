@@ -149,10 +149,11 @@ const terminalInput = document.getElementById('terminal-input');
 const terminalBody = document.getElementById('terminal-body');
 
 const commands = {
-    'help': 'Commandes disponibles:\n - skills : Affiche les compétences clés en IA\n - projects : Liste des projets récents\n - contact : Coordonnées directes\n - clear : Efface l\'écran de la console',
-    'skills': 'Compétences Principales:\n [1] Deep Learning: PyTorch, TensorFlow, CUDA\n [2] LLM/NLP: RAG, Fine-Tuning (LoRA), LangChain, vLLM\n [3] Computer Vision: YOLOv9, OpenCV, TensorRT\n [4] MLOps: Kubernetes, Triton Server, MLflow, Docker',
-    'projects': 'Projets Phares:\n -> NeuroRAG Enterprise (Système RAG 10M+ docs)\n -> VisionSentinel Edge (Analyse vidéo temps réel)\n -> AutoDeploy LLM Cluster (Infrastructures K8s GPU)',
-    'contact': 'Contact Direct:\n Email: aboubacar.ridouane@example.com\n GitHub: github.com/aboubacar-ridouane\n LinkedIn: linkedin.com/in/aboubacar-ridouane',
+    'help': 'Commandes disponibles:\n - skills : Affiche les compétences clés (IA & Mobile)\n - projects : Liste des projets récents\n - contact : Coordonnées directes\n - cv : Télécharge mon CV (PDF)\n - clear : Efface l\'écran de la console',
+    'skills': 'Compétences Principales:\n [1] IA / LLM: RAG, Fine-Tuning (LoRA), LangChain, Gemma\n [2] Deep Learning: PyTorch, HuggingFace\n [3] Computer Vision: YOLO, OpenCV\n [4] Développement Mobile: applications Android & iOS',
+    'projects': 'Projets Phares:\n -> IA Souveraine du Niger (questions en langage naturel sur les données de l\'INS)\n -> EDUNA, l\'assistant IA d\'EduNiger (basé sur Gemma)\n -> CAT-INNOV, application mobile universitaire (Flutter)\n -> BaseUAM (baseuam.org) et Starconnect (starconnect.store)',
+    'cv': 'Téléchargement du CV en cours... (cv/CV-Aboubacar-Hamidou-Ridouane.pdf)',
+    'contact': 'Contact Direct:\n Email: aboubacarhamidouridouane@gmail.com\n WhatsApp: +227 80 92 94 40',
     'clear': 'CLEAR'
 };
 
@@ -170,6 +171,10 @@ terminalInput.addEventListener('keydown', function (e) {
         if (inputVal === 'clear') {
             terminalBody.innerHTML = '';
         } else if (commands[inputVal]) {
+            if (inputVal === 'cv') {
+                const link = document.querySelector('a[data-goatcounter-click="telechargement-cv"]');
+                if (link) link.click();
+            }
             const resRow = document.createElement('div');
             resRow.className = 'terminal-output';
             resRow.style.color = 'var(--cyan-primary)';

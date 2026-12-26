@@ -209,7 +209,7 @@ body {
 
 .nav-links {
     display: flex;
-    gap: 32px;
+    gap: 22px;
     list-style: none;
 }
 
@@ -944,6 +944,167 @@ footer {
 }
 
 /* Responsive Breakpoints */
+/* ==========================================================================
+   PARCOURS, CERTIFICATIONS & CV
+   ========================================================================== */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-cv-btn {
+    padding: 8px 14px;
+    font-size: 0.85rem;
+}
+
+.contact-cv-btn {
+    margin-left: 12px;
+}
+
+.parcours-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.parcours-heading {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.parcours-heading i {
+    color: var(--cyan-primary);
+}
+
+.timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 24px;
+    border-left: 2px solid var(--border-glow);
+}
+
+.timeline-item {
+    position: relative;
+    padding: 20px 24px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -32px;
+    top: 26px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--cyan-primary);
+    box-shadow: 0 0 12px var(--cyan-glow);
+}
+
+.timeline-date {
+    font-family: var(--font-code);
+    font-size: 0.8rem;
+    color: var(--cyan-primary);
+    margin-bottom: 6px;
+}
+
+.timeline-title {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+
+.timeline-org {
+    font-size: 0.9rem;
+    color: var(--violet-accent);
+    margin-bottom: 8px;
+}
+
+.timeline-desc {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.certs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+.cert-card {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 22px;
+    color: inherit;
+    text-decoration: none;
+}
+
+.cert-icon {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    color: var(--cyan-primary);
+    background: rgba(6, 182, 212, 0.1);
+    border: 1px solid rgba(6, 182, 212, 0.2);
+}
+
+.cert-title {
+    font-family: var(--font-heading);
+    font-size: 1.02rem;
+    margin-bottom: 6px;
+}
+
+.cert-org {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.cert-verify {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 0.8rem;
+    color: var(--emerald-accent);
+}
+
+.awards-list {
+    padding: 28px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.award-item {
+    display: flex;
+    gap: 14px;
+    align-items: baseline;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.award-item i {
+    color: var(--violet-accent);
+    width: 18px;
+    flex-shrink: 0;
+}
+
+.award-item strong {
+    color: var(--text-main);
+}
+
 @media (max-width: 992px) {
     .hero-grid {
         grid-template-columns: 1fr;
@@ -966,7 +1127,24 @@ footer {
         display: none;
     }
 
+    .parcours-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-cv-btn {
+        margin: 16px 0 0 0;
+    }
+
     .hero-title {
         font-size: 2.8rem;
+    }
+}
+.nav-actions .btn {
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    .nav-actions .btn-primary {
+        display: none;
     }
 }
